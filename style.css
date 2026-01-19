@@ -1,0 +1,16 @@
+.container {
+    display: flex; /* Включаем Flexbox */
+    flex-direction: column; /* Элементы располагаются вертикально */
+    /* Дополнительные свойства для выравнивания */
+    /* align-items: center; /* Выравнивание по центру (горизонтали) */
+    /* justify-content: center; /* Выравнивание по центру (вертикали) */
+    /* gap: 10px; /* Отступы между элементами (современный вариант) */
+}
+
+body {
+    font-family: "JetBrains Mono", sans-serif;
+}
+
+* {
+    color: brown;
+}
